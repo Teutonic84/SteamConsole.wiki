@@ -1,0 +1,1 @@
+Put something in here about how to view the controller button mappings and how to use xpadder to create custom mappings for specific games and applications.
